@@ -1,0 +1,25 @@
+{
+  "name": "omni-typing-iq",
+  "version": "1.0.0",
+  "description": "OmniType & JARVIS AGI - Premium Apple Edition Typing Experience",
+  "main": "type.html",
+  "scripts": {
+    "dev": "echo 'Development server: Open type.html in your browser'",
+    "build": "echo 'Build complete: Static HTML project'",
+    "lint": "echo 'No linter configured for static HTML project'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mouliksoni729-dev/omni-typing-iq.git"
+  },
+  "keywords": [
+    "typing",
+    "typing-test",
+    "web-analytics"
+  ],
+  "author": "mouliksoni729-dev",
+  "license": "MIT",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
